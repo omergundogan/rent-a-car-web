@@ -1,0 +1,8 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+.w3.org	TRUE	/	FALSE	1999999999	__cf_bm	Dba3zTHOZqqVerPBk.mW_HgYfeRQ1HfuOVTG2WkFbFI-1729448111-1.0.1.1-wQZzD2iRfIh8nEnxv4VgTD_L_ddV3dhW2U.SIVb2.SdPUrNtZQ4tZ6j7714M.VMn64CAJBxvf5oxrs2Q0lqSLQ
+.youtube.com	TRUE	/	FALSE	1999999999	YSC	YbnbHKTpTmY
+.youtube.com	TRUE	/	FALSE	1999999999	VISITOR_INFO1_LIVE	v7TOIOt0oSQ
+.youtube.com	TRUE	/	FALSE	1999999999	VISITOR_PRIVACY_METADATA	CgJUUhIEGgAgNA%3D%3D
+www.youtube.com	TRUE	/	FALSE	1999999999	SameSite	none
+
